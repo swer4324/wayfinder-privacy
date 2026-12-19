@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Informativa privacy della prima beta Android di WayFinder: dati locali, posizione, pacchetti geografici e contatti.">
+  <title>WayFinder — Informativa privacy</title>
+  <style>
+    :root { color-scheme: light dark; --bg: #fafafa; --fg: #242629; --muted: #555b64; --line: #dedfe2; --link: #9c322d; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #1b1c1e; --fg: #f4f4f5; --muted: #b9bdc2; --line: #414449; --link: #ff9a94; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.7 system-ui, sans-serif; }
+    main { max-width: 800px; margin: auto; padding: 48px 24px 72px; }
+    h1 { margin: 0; font-size: clamp(2rem, 6vw, 2.8rem); line-height: 1.15; }
+    h2 { margin: 32px 0 8px; font-size: 1.2rem; line-height: 1.35; }
+    p { margin: 12px 0; } a { color: var(--link); overflow-wrap: anywhere; }
+    header { padding-bottom: 24px; border-bottom: 1px solid var(--line); }
+    .eyebrow, footer { color: var(--muted); font-size: .9rem; }
+    footer { border-top: 1px solid var(--line); margin-top: 32px; padding-top: 18px; }
+  </style>
+</head>
+<body><main>
+  <header>
+    <p class="eyebrow">WAYFINDER · ANDROID · PRIMA BETA</p>
+    <h1>Informativa privacy</h1>
+    <p>Ultimo aggiornamento: 19 dicembre 2026.</p>
+    <p>Questa informativa riguarda la prima beta di WayFinder, senza account, pubblicità o acquisti in-app. I luoghi privati e i calcoli di navigazione restano sul dispositivo. I servizi remoti utilizzati per i dati geografici ricevono invece i metadati tecnici delle connessioni.</p>
+  </header>
+
+  <h2>1. Titolare e contatti</h2>
+  <p>Il titolare del trattamento è Andrea Toffano, sviluppatore di WayFinder. Per assistenza, domande sulla privacy o esercizio dei diritti puoi scrivere a <a href="mailto:andreatoffanosm@gmail.com">andreatoffanosm@gmail.com</a>.</p>
+
+  <h2>2. Posizione e orientamento</h2>
+  <p>Con il tuo permesso Android, l'app usa la posizione approssimativa o precisa per calcolare direzione e distanza in linea d'aria dalla meta e trovare risultati vicini. I sensori di orientamento consentono di muovere la bussola. Questi dati sono elaborati localmente e le coordinate GPS non sono inviate automaticamente ai servizi dei pacchetti geografici o allo sviluppatore. Non è richiesto il permesso di posizione in background.</p>
+  <p>Puoi cercare una città, inserire coordinate e scegliere una meta anche senza concedere la posizione; direzione, distanza e ricerca di prossimità dipendono dalla disponibilità dei dati necessari. Puoi revocare i permessi dalle impostazioni Android.</p>
+
+  <h2>3. Luoghi salvati e cronologia</h2>
+  <p>Quando lo richiedi, WayFinder conserva sul dispositivo nomi e coordinate dei luoghi salvati, Casa, Lavoro e la posizione dell'auto. La cronologia delle ultime 50 mete è facoltativa e inizialmente disattivata. Disattivarla interrompe la registrazione e conserva le voci precedenti finché le elimini. Non sono previste sincronizzazione degli spostamenti, profili pubblici o un account WayFinder nella prima beta.</p>
+  <p>I dati privati restano nell'area locale dell'app fino alla cancellazione tramite le funzioni disponibili o alla rimozione dei dati dell'app dalle impostazioni Android. Rimuovere un pacchetto geografico non elimina i luoghi privati. WayFinder non offre un proprio backup cloud.</p>
+
+  <h2>4. Statistiche sperimentali facoltative</h2>
+  <p>Le statistiche energetiche, se attivate, conservano localmente durata e riduzione della percentuale di batteria, aggregate per modalità GPS.</p>
+  <p>Il confronto pedonale, se attivato e autorizzato mediante il permesso per l'attività fisica, usa il sensore passi, l'orientamento e due posizioni GPS per confrontare uno spostamento stimato con quello osservato. Sono conservate soltanto statistiche aggregate dello scarto e dell'incertezza, senza coordinate o percorsi nelle statistiche. I valori non sono inviati allo sviluppatore e si possono cancellare. La funzione è sperimentale, destinata alla navigazione, e non svolge valutazioni mediche o di fitness.</p>
+
+  <h2>5. Rete e pacchetti geografici</h2>
+  <p>Le città integrate e la ricerca nei database installati funzionano sul dispositivo. Per importare un pacchetto, l'app legge il file scelto tramite il selettore Android e ne verifica dimensioni, checksum e struttura prima dell'installazione locale.</p>
+  <p>Quando scegli un download disponibile nel catalogo, l'app si connette via HTTPS a GitHub e ai suoi server di distribuzione. Il servizio riceve l'indirizzo IP, i normali metadati della richiesta e il riferimento al pacchetto richiesto. Il paese del pacchetto è una tua scelta e non rappresenta necessariamente la tua posizione. Le ricerche testuali, i luoghi privati e le coordinate GPS non sono inseriti nelle richieste di download. Disponibilità e copertura dei pacchetti dipendono dalla release dei dati.</p>
+  <p>L'app programma inoltre una verifica periodica delle versioni del catalogo pubblico su <code>stac.overturemaps.org</code>. La richiesta non include coordinate o luoghi privati. Android può posticipare questa attività.</p>
+  <p>Gli operatori dei servizi di rete possono registrare IP, data e ora, richieste e informazioni tecniche per erogazione, sicurezza e funzionamento. GitHub dichiara anche l'inferenza di una posizione geografica generale dall'IP. Questi metadati sono distinti dalla posizione GPS elaborata dall'app. Per le pratiche del servizio, la conservazione e i trasferimenti internazionali consulta l'<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">informativa GitHub</a> e l'<a href="https://www.linuxfoundation.org/legal/privacy-policy">informativa Linux Foundation</a> per i servizi Overture interessati. Lo sviluppatore non riceve i tuoi luoghi privati attraverso questi download.</p>
+
+  <h2>6. Condivisione scelta dall'utente</h2>
+  <p>Se apri una meta in un navigatore esterno, l'app passa le coordinate della meta all'app scelta. Se usi Condividi, il selettore Android permette di inviare nome e coordinate della meta al destinatario o all'app selezionati. Può trattarsi anche di un luogo privato: condividilo soltanto se intendi comunicarlo. L'azione è avviata da te e i destinatari trattano i dati secondo le proprie condizioni.</p>
+
+  <h2>7. Assistenza e basi del trattamento</h2>
+  <p>Le funzionalità locali sono eseguite su tua richiesta; l'accesso a posizione e sensori soggetti ad autorizzazione dipende dai permessi Android e dalle opzioni facoltative che attivi. Se un trattamento si basa sul consenso, puoi ritirarlo senza pregiudicare la liceità del trattamento precedente.</p>
+  <p>Se scrivi all'assistenza, il titolare riceve indirizzo email, testo e allegati che invii per rispondere alla richiesta. Il trattamento è necessario per fornire l'assistenza richiesta o si basa sul legittimo interesse a gestire le comunicazioni, secondo il caso. Le comunicazioni sono conservate per il tempo necessario alla gestione e, normalmente, non oltre 12 mesi dall'ultima risposta, salvo obblighi di legge o necessità di tutela di diritti.</p>
+  <p>La posta è gestita tramite Gmail; il relativo fornitore tratta i dati secondo le proprie condizioni e l'<a href="https://policies.google.com/privacy?hl=it">informativa Google</a>. Non inviare posizioni private o dati personali non necessari. La corrispondenza non viene usata per pubblicità. Lo sviluppatore non può cancellare da remoto i dati rimasti esclusivamente sul tuo telefono.</p>
+
+  <h2>8. Diritti e sicurezza</h2>
+  <p>Nei casi previsti dalla normativa applicabile puoi chiedere accesso, rettifica, cancellazione, limitazione, opposizione e portabilità dei dati trattati dal titolare scrivendo al contatto indicato. Puoi inoltre presentare un reclamo all'autorità competente, in Italia il <a href="https://www.garanteprivacy.it/">Garante per la protezione dei dati personali</a>. Per i dati gestiti autonomamente dai servizi terzi, rivolgiti anche ai rispettivi contatti privacy.</p>
+  <p>L'app conserva i dati privati nella propria area Android e usa HTTPS per le connessioni remote descritte. I permessi richiesti riguardano le funzioni indicate; l'app non richiede contatti, microfono, fotocamera o raccolta fotografica per la navigazione.</p>
+
+  <h2>9. Minori, pubblicità futura e aggiornamenti</h2>
+  <p>La prima beta è destinata a persone dai 13 anni e non è progettata specificamente per bambini. Non include SDK pubblicitari, pubblicità o acquisti in-app. Pubblicità e funzioni Premium sono previste per una fase successiva: prima della loro attivazione saranno aggiornate questa informativa, le dichiarazioni dello Store e gli eventuali consensi richiesti. Le funzioni future non sono descritte come già disponibili.</p>
+  <p>La versione aggiornata dell'informativa sarà pubblicata su questa pagina, indicando la data. Modifiche sostanziali al trattamento richiederanno le comunicazioni e, ove necessario, le scelte dell'utente previste dalla normativa.</p>
+
+  <footer>Questa pagina non incorpora strumenti di analisi o pubblicità. L'hosting GitHub Pages registra l'IP dei visitatori per sicurezza secondo le proprie informative. Contatto: <a href="mailto:andreatoffanosm@gmail.com">andreatoffanosm@gmail.com</a>.</footer>
+</main></body>
+</html>
